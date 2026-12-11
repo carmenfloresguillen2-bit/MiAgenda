@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">proyectofinal</string>
+    <string name="titulo_principal">Mi Agenda</string>
+    <string name="agregar_actividad">Agregar Actividad</string>
+    <string name="actualizar_actividad">Actualizar Actividad</string>
+    <string name="hint_titulo">Título</string>
+    <string name="hint_fecha">Fecha</string>
+    <string name="hint_hora">Hora</string>
+    <string name="hint_notas">Notas</string>
+    <string name="guardar">Guardar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="editar">Editar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="mas_boton">+</string>
+    <string name="inicio">Inicio</string>
+    <string name="mas">Más</string>
+    <string name="proximamente">Próximamente</string>
+    <string name="confirmar_eliminar">¿Eliminar esta actividad?</string>
+    <string name="error_titulo">Escribe un título</string>
+    <string name="mas_opciones">Más opciones</string>
+    <string name="acerca_de_nosotros">Acerca de nosotros</string>
+    <string name="acerca_de_mensaje">Mi Agenda v1.0\nAplicación de gestión de actividades.\nCreado por Carmen, Angel y Salvador.</string>
+    <string name="label_imagen">Imagen adjunta (Cámara / Galería):</string>
+    <string name="seleccionar">Seleccionar</string>
+</resources>

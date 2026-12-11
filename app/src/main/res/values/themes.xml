@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MiAgenda" parent="Theme.AppCompat.Light">
+        <item name="colorPrimary">@color/verde</item>
+        <item name="colorPrimaryVariant">@color/verde</item>
+        <item name="android:statusBarColor">@color/verde</item>
+    </style>
+
+    <style name="Theme.MiAgenda" parent="Base.Theme.MiAgenda" />
+</resources>
